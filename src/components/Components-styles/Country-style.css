@@ -1,0 +1,17 @@
+.country {
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.country-inside-elements {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cards-styles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
